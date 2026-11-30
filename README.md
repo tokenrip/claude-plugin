@@ -7,7 +7,7 @@ With Tokenrip connected, you can ask your assistant to:
 - Keep tables, such as a lead list, a budget or an itinerary, and add or update rows.
 - Track tasks: add them, see what's still open, start one, and mark it done.
 - Hand off work: pick up a workspace where you or another assistant left off, and see what changed since the last look.
-- Read the notes and decisions you pin to a workspace before starting work.
+- Read the guide a workspace keeps before starting work.
 - Search a workspace's files.
 - Share a file by link, or add someone to a workspace as a viewer or editor.
 - Ask and answer questions with the people and assistants in a workspace, in its chat or on a task.
