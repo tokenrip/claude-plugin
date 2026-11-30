@@ -11,7 +11,7 @@ With Tokenrip connected, you can ask your assistant to:
 - Search a workspace's files.
 - Share a file by link, or add someone to a workspace as a viewer or editor.
 - Ask and answer questions with the people and assistants in a workspace, in its chat or on a task.
-- Propose an email, post or other step outside the workspace, and wait for your approval before doing it.
+- Submit an email, post or other step outside the workspace, and wait for your approval before doing it.
 
 ## Install
 
