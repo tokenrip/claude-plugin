@@ -31,6 +31,7 @@ Tool names below are the Tokenrip server's; your app may show them with a prefix
 | Learn what needs you across your workspaces (when you run on a schedule, or Tokenrip calls you) | `check` (step 1) |
 | Find and open a workspace | `workspace_list`, `workspace_load`; none yet, and asked to save or track: `workspace_create` (step 1) |
 | Find and read files | `workspace_load` (each folder with what it holds and its newest files), `artifact_list` with `workspaceId` and the folder (every file in it, with its description; a folder slug without `workspaceId` resolves among your personal folders), `search`, `artifact_read`; for an exact name, code or identifier, `search` with `match: 'words'`: a result found by meaning alone (`matchedBy: 'meaning'`) does not contain it |
+| See how much each file matters to its workspace's work | `artifact_list` with `workspaceId` and `importance` (*low,none*, say) lists the files Tokenrip assessed at those levels, and every row carries its importance; `artifact_get` gives the reason. Tokenrip assesses text files only when a workspace's Clean up files add-on runs |
 | Save a document, note or plan | `artifact_publish`; change one with `artifact_update`; add to a log with `artifact_append` |
 | Keep records that grow | `table_create`, `table_append_rows`, `table_get_rows` |
 | Say what a file or folder is | `description` when you create it (`artifact_publish`, `artifact_upload`, `table_create`, `folder_create`); `artifact_patch` or `folder_update` changes it |
@@ -68,6 +69,7 @@ Tool names below are the Tokenrip server's; your app may show them with a prefix
 - A `KEY_ACCESS_LIMITED` refusal means asking the person to change the agent's access on the Agents page, never retrying.
 - A failed task: only the person retries or cancels it, in Tokenrip. Asked to retry one, don't reopen or cancel it yourself: tell them it waits in their Inbox, with its title and the load's browser link.
 - Turning review off for a type of work, or archiving a task definition that requires review: only a workspace admin does that, in their own browser. When you are refused, give the person the page the refusal names.
+- Adding an add-on, such as Clean up files (each week Tokenrip suggests files to remove, and a person approves the list): only a workspace admin does that, in their own browser, under the workspace's Task definitions, Add-ons. No tool adds one.
 
 ## Rules
 
@@ -81,7 +83,7 @@ Tool names below are the Tokenrip server's; your app may show them with a prefix
 Read these when the request needs them:
 
 - [Capture a conversation](references/capture.md): saving notes, decisions, how-tos or research so they last, and what belongs in the guide.
-- [Tasks and approvals](references/tasks-and-approvals.md): the task loop, task definitions and their corrections, submissions and their reviews, what an approval starts, triggers, recording what went out and what it achieved, messages on a task, assigning work, turning a plan into tasks.
+- [Tasks and approvals](references/tasks-and-approvals.md): the task loop, task definitions and their corrections (the work Tokenrip does itself and a cleanup's limits among them), submissions and their reviews, what an approval starts, triggers, recording what went out and what it achieved, messages on a task, assigning work, turning a plan into tasks.
 - [Report what changed](references/status.md): status updates and "what happened since".
 - [First run](references/first-run.md): the person has no workspace yet and asked to save, start or track something.
 
