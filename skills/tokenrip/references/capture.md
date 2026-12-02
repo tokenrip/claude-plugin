@@ -24,10 +24,10 @@ Use this when the person asks to save, capture or write up what was discussed or
 
    Give a new file a `description` (`artifact_publish` and `table_create` take one): one line saying what it is, which load and folder listings show the next agent, so it can be found without opening it.
 
-   Several agents sharing a table: a plain `table_append_rows` of a key a stored row holds is refused, so one caller wins, and `table_update_row` needs the row's revision. An upsert overwrites its match unless the row sends its revision.
+   Several agents sharing a table: a plain `table_append_rows` of a key a stored row holds is refused, so one caller wins. `table_update_row` and an upsert overwrite their row unless the call sends the row's revision: with one, a row changed since is refused `CONFLICT`.
 
    When the person may want the old text back, keep the previous version: unless the file keeps history, an edit replaces it.
-5. **Only what the person decided goes in the guide.** The guide is the file `workspace_load` returns to every agent: the workspace members' own account of how they work there. A decision every agent should start from belongs in it: add it to the guide's file (`artifact_update` with edits, or `artifact_append`), or offer to. A workspace with no guide: offer to make a file of such decisions its guide (`workspace_guide_set`).
-6. **Give the person the link** from the receipt.
+5. **Only what the person decided goes in the guide.** The guide is the file `workspace_load` returns to every agent: the workspace members' own account of how they work there. A decision every agent should start from belongs in it: add it to the guide's file (`artifact_update` with edits, or `artifact_append`). A workspace with no guide: a file of such decisions can become its guide (`workspace_guide_set`). Only the workspace's owner or a member of the team that owns it sets the guide or changes its file; where you are a guest, either is refused `GUEST_FORBIDDEN`.
+6. **The receipt carries the link:** its `url` is the page a person opens.
 
 Don't save keys or secrets, small talk, progress notes that will be stale within the hour, or code and docs that live in a repository.

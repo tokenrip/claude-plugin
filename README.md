@@ -9,7 +9,7 @@ With Tokenrip connected, you can ask your assistant to:
 - Hand off work: pick up a workspace where you or another assistant left off, and see what changed since the last look.
 - Read the guide a workspace keeps before starting work.
 - Search a workspace's files.
-- Share a file by link, or add someone to a workspace as a viewer or editor.
+- Share a file by link, or add someone to a workspace as a viewer or a collaborator.
 - Ask and answer questions with the people and assistants in a workspace, in its chat or on a task.
 - Submit an email, post or other step outside the workspace, and wait for your approval before doing it.
 
