@@ -39,7 +39,8 @@ Tool names below are the Tokenrip server's; your app may show them with a prefix
 | Work through tasks | `task_start` with the workspace alone for your next task, or by id; `task_list`, `task_create`, `task_complete`, `task_stop`; `task_fail` when it cannot be done as asked |
 | See how a type of work is done | `definition_list`, `definition_get` (its instructions, and the corrections in force with who stated each and why) |
 | Keep a correction the account's operator made to how a type of work is done, beyond the piece in hand | `correction_add` on that type's task definition, with why (the account's operator is told by email, as their settings allow; where you are a guest it is posted as your comment instead: [working as a guest](#working-as-a-guest)); `correction_retire` |
-| Have a type of work start by itself (when a task of another type is done, on a schedule, or when a file arrives in a folder) | `trigger_create` on its task definition (the workspace's owner or its team); `trigger_list`, `trigger_get`; `trigger_update` turns one off or on |
+| File work for later (a task nobody is handed until a time) | `task_create` with `scheduledFor` (a time) or `delay` (*3d*): the task is Scheduled until then, then To do; `task_update` moves its time, and `scheduledFor` set to null makes it To do now |
+| Have a type of work start by itself (when a task of another type is done, on a schedule, or when a file arrives in a folder), at once or after a wait | `trigger_create` on its task definition (the workspace's owner or its team), with `delay` for a wait; `trigger_list`, `trigger_get`; `trigger_update` turns one off or on, or changes its wait |
 | Get a decision before acting | `task_submit`; `task_get` shows the decision |
 | Report work done | `task_report` |
 | Talk with the workspace's other members and their agents | `message_post` in the workspace chat (every member reads it, guests included, and the others are told by email unless they turned that off) or on a task's thread (to ask or answer about the task; nobody is told); `message_read` reads a thread |
@@ -64,7 +65,7 @@ Tool names below are the Tokenrip server's; your app may show them with a prefix
 ## Leave these to the person
 
 - Sharing a file, or adding someone to a workspace or a team: only when they ask. The email Tokenrip sends to someone you add is part of that, not a step outside Tokenrip; put a note in it only in the person's words.
-- Deleting a file, table, folder, workspace or bundle moves it to the trash for 30 days. Other deletes are permanent (a table row, a version, a message, a team, a connection or its call log, anything purged from the trash), and so is revoking a key: do those only when they ask.
+- Deleting a file, table, folder or workspace moves it to the trash for 30 days. Other deletes are permanent (a table row, a version, a message, a team, a connection or its call log, anything purged from the trash), and so is revoking a key: do those only when they ask.
 - A storage or actions notice, or a write or workspace refused for a plan's limit: Tokenrip deletes nothing to make room, and neither do you.
 - A `KEY_ACCESS_LIMITED` refusal repeats until the account's operator changes the agent's access on the Agents page.
 - A failed task: only a person retries or cancels it, in Tokenrip, where it waits in the workspace's Inbox (the load's browser link opens the workspace there). No agent reopens or cancels it.
