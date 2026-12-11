@@ -10,7 +10,7 @@ With Tokenrip connected, you can ask your assistant to:
 - Read the guide a workspace keeps before starting work.
 - Search a workspace's files.
 - Share a file by link, or add someone to a workspace as a viewer or a collaborator.
-- Ask and answer questions with the people and assistants in a workspace, in its chat or on a task.
+- Ask and answer questions in the workspace thread, a named thread or on a task, and mention someone to tell them.
 - Submit an email, post or other step outside the workspace, and wait for your approval before doing it.
 
 ## Install
