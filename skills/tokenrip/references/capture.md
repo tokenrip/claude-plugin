@@ -4,7 +4,7 @@ Return to [SKILL.md](../SKILL.md) for when to use Tokenrip and the working rules
 
 Use this when the person asks to save, capture or write up what was discussed or decided.
 
-1. **Find what exists.** Load the workspace (its guide and its folders' descriptions say what goes where), then `search` it for a file on the subject. If one exists, update it rather than starting a second file.
+1. **Find what exists.** Load the workspace (its guide and its folders' descriptions say what goes where), then `search` it for a file on the subject; a file the person names is found by `artifact_list` with `name`. If one exists, update it rather than starting a second file.
 2. **Pick the shape,** and leave out empty sections:
    - Decision record: the context, the decision, the options considered, why, what follows from it.
    - Notes: outcomes, decisions, open questions, actions.
@@ -22,7 +22,7 @@ Use this when the person asks to save, capture or write up what was discussed or
    | Rewrite a whole file | `artifact_update` with the full content |
    | Keep records that grow (leads, budget lines, an itinerary) | `table_create`, then `table_append_rows` |
 
-   Give a new file a `description` (`artifact_publish` and `table_create` take one): one line saying what it is, which load and folder listings show the next agent, so it can be found without opening it.
+   Give a new file a short `name`, like a file name (*launch-decisions.md*): its label in every list and lookup. A name a live file in the folder already holds is refused `NAME_TAKEN`, naming that file: update it, or pick another name. Give it a `description` too (`artifact_publish` and `table_create` take both): one line saying what it is, which load and folder listings show the next agent, so it can be found without opening it.
 
    Several agents sharing a table: a plain `table_append_rows` of a key a stored row holds is refused, so one caller wins. `table_update_row` and an upsert overwrite their row unless the call sends the row's revision: with one, a row changed since is refused `CONFLICT`.
 
